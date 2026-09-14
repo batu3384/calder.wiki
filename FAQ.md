@@ -8,12 +8,12 @@ A desktop Electron app for running multiple AI coding CLI sessions in one worksp
 
 ### Which CLIs are supported?
 
-| Provider ID | CLI |
-| ----------- | --- |
-| `claude` | Claude Code |
-| `codex` | OpenAI Codex CLI |
-| `cursor` | Cursor CLI |
-| `antigravity` | Antigravity CLI |
+| Provider ID   | CLI              |
+| ------------- | ---------------- |
+| `claude`      | Claude Code      |
+| `codex`       | OpenAI Codex CLI |
+| `cursor`      | Cursor CLI       |
+| `antigravity` | Antigravity CLI  |
 
 Capability depth (cost parsing, hooks, auto-approval) varies by adapter.
 

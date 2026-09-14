@@ -6,14 +6,14 @@ Repository: [github.com/batu3384/calder](https://github.com/batu3384/calder)
 
 ## Quick links
 
-| Topic | Page |
-| ----- | ---- |
-| Install & first run | [Getting Started](Getting-Started) |
-| Main / preload / renderer layout | [Architecture](Architecture) |
-| Common problems | [Troubleshooting](Troubleshooting) |
-| Short answers | [FAQ](FAQ) |
-| Threat model & reporting | [Security](Security) |
-| Now / Next / Later plan | [Roadmap](Roadmap) |
+| Topic                            | Page                               |
+| -------------------------------- | ---------------------------------- |
+| Install & first run              | [Getting Started](Getting-Started) |
+| Main / preload / renderer layout | [Architecture](Architecture)       |
+| Common problems                  | [Troubleshooting](Troubleshooting) |
+| Short answers                    | [FAQ](FAQ)                         |
+| Threat model & reporting         | [Security](Security)               |
+| Now / Next / Later plan          | [Roadmap](Roadmap)                 |
 
 ## What Calder does
 

@@ -42,12 +42,12 @@ flowchart LR
 
 Calder respects CLI vendor home directories. Summary from [docs/architecture/calder-isolation-boundary.md](https://github.com/batu3384/calder/blob/main/docs/architecture/calder-isolation-boundary.md):
 
-| Writes allowed | Writes forbidden |
-| -------------- | ---------------- |
-| `~/.calder/` | `~/.claude/`, `~/.codex/`, `~/.gemini/`, `~/.cursor/` |
-| `<project>/.calder/` | |
-| Electron `userData` | |
-| Temp `calder-*` (screenshots, bridge) | |
+| Writes allowed                        | Writes forbidden                                      |
+| ------------------------------------- | ----------------------------------------------------- |
+| `~/.calder/`                          | `~/.claude/`, `~/.codex/`, `~/.gemini/`, `~/.cursor/` |
+| `<project>/.calder/`                  |                                                       |
+| Electron `userData`                   |                                                       |
+| Temp `calder-*` (screenshots, bridge) |                                                       |
 
 **Conscious exceptions (user consent):** Provider Update Center installs system CLIs; mobile dependency doctor installs tooling.
 

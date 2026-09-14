@@ -17,11 +17,11 @@
 
 Download from [GitHub Releases](https://github.com/batu3384/calder/releases):
 
-| Platform | Formats |
-| -------- | ------- |
-| macOS | `.dmg`, `.zip` |
-| Linux | `.deb`, `.AppImage` |
-| Windows | NSIS installer, portable `.exe` |
+| Platform | Formats                         |
+| -------- | ------------------------------- |
+| macOS    | `.dmg`, `.zip`                  |
+| Linux    | `.deb`, `.AppImage`             |
+| Windows  | NSIS installer, portable `.exe` |
 
 ### From source (developers)
 
